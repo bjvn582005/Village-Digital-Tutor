@@ -1,0 +1,1578 @@
+{
+    "syllabus_data": [
+        {
+            "class_level": "Class 1",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Marigold (main)",
+                        "Raindrops (supplementary)"
+                    ],
+                    "topics_en": [
+                        "A Happy Child",
+                        "Three Little Pigs",
+                        "After a Bath",
+                        "The Bubble, the Straw, and the Shoe",
+                        "One Little Kitten",
+                        "Lalu and Peelu",
+                        "Once I Saw a Little Bird",
+                        "Mittu and the Yellow Mango",
+                        "Merry-Go-Round",
+                        "Circle",
+                        "If I Were an Apple",
+                        "Our Tree",
+                        "A Kite",
+                        "Sundari",
+                        "A Little Turtle",
+                        "The Tiger and the Mosquito",
+                        "Clouds",
+                        "Anandi's Rainbow",
+                        "Flying-Man",
+                        "The Tailor and his Friend"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Rimjhim"
+                    ],
+                    "topics_en": [],
+                    "topics_hi": [
+                        "वर्णमाला (Swar and Vyanjan recognition)",
+                        "Two/Three Letter Words",
+                        "Simple Sentences",
+                        "Poems & Stories",
+                        "Grammar (Sangya, Kriya basics)",
+                        "Creative Writing",
+                        "Listening & Speaking"
+                    ]
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Maths Magic",
+                        "Joyful Mathematics"
+                    ],
+                    "topics_en": [
+                        "Shapes and Space",
+                        "Numbers from One to Nine",
+                        "Addition",
+                        "Subtraction",
+                        "Numbers from Ten to Twenty",
+                        "Time",
+                        "Measurement",
+                        "Numbers from Twenty-one to Fifty",
+                        "Data Handling",
+                        "Patterns",
+                        "Numbers",
+                        "Money",
+                        "How Many"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Environmental Studies (EVS)",
+                    "books": [],
+                    "topics_en": [
+                        "My Family & Friends",
+                        "My School",
+                        "Our Body",
+                        "Food We Eat",
+                        "Animals & Birds",
+                        "Plants Around Us",
+                        "Seasons",
+                        "Safety Rules"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Other Activities",
+                    "books": [],
+                    "topics_en": [],
+                    "sub_categories": [
+                        {
+                            "name": "Art & Craft",
+                            "topics": [
+                                "Drawing Basics",
+                                "Craft Work",
+                                "Thematic Drawing",
+                                "Collage creation"
+                            ]
+                        },
+                        {
+                            "name": "Computer Basics",
+                            "topics": [
+                                "Introduction to Computers",
+                                "Parts of a computer",
+                                "Mouse & keyboard operations",
+                                "Paint software",
+                                "Basic typing"
+                            ]
+                        },
+                        {
+                            "name": "Physical Education",
+                            "topics": [
+                                "Basic exercises",
+                                "Team games",
+                                "Health and hygiene practices"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_en": [],
+                    "topics_local": [
+                        "పదబంధాలు (Words & Phrases)",
+                        "అక్షరాలు పరిచయం (Introduction to Alphabets)",
+                        "పదాల వల్ల పదాలు (Words from Words)",
+                        "చిత్రాలు చూసి చెప్పు (Picture Description)",
+                        "సరళ కథలు (Simple Stories)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_en": [],
+                    "topics_local": [
+                        "ಅಕ್ಷರ ಪರಿಚಯ (Introduction to Letters)",
+                        "ಮಗು ಮತ್ತು ಮನೆಯಲ್ಲಿ (Child and Home)",
+                        "ವರುಷದ ಋತುಗಳು (Seasons of the Year)",
+                        "ಸಾರು ಕಥೆಗಳು (Short Stories)",
+                        "ಕಾವ್ಯ (Poetry: Festivals, Animals, Family)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_en": [],
+                    "topics_local": [
+                        "எழுத்து அறிமுகம் (Introduction to Letters)",
+                        "என் குடும்பம் (My Family)",
+                        "விலங்குகள் (Animals)",
+                        "பள்ளி (School)",
+                        "சிறிய கதைகள் (Short Stories)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 2",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Marigold",
+                        "Raindrops"
+                    ],
+                    "topics_en": [
+                        "First Day at School",
+                        "Haldi's Adventure",
+                        "I am Lucky!",
+                        "I Want",
+                        "A Smile",
+                        "The Wind and the Sun",
+                        "Rain",
+                        "Storm in the Garden",
+                        "Zoo Manners",
+                        "Funny Bunny",
+                        "Mr. Nobody",
+                        "Curlylocks and the Three Bears",
+                        "On My Blackboard I can Draw",
+                        "Make it Shorter",
+                        "I am the Music Man",
+                        "The Mumbai Musicians",
+                        "Granny Granny Please Comb my Hair",
+                        "The Magic Porridge Pot",
+                        "Strange Talk",
+                        "The Grasshopper and the Ant"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Rimjhim"
+                    ],
+                    "topics_en": [],
+                    "topics_hi": [
+                        "पाठ 1: ऊँट चला",
+                        "पाठ 2: भालू ने खेली फुटबॉल",
+                        "पाठ 3: म्याऊँ, म्याऊँ!!",
+                        "पाठ 4: अधिक बलवान कौन?",
+                        "पाठ 5: दोस्तों के साथ",
+                        "पाठ 6: बहुत हुआ",
+                        "पाठ 7: मेरी किताब",
+                        "पाठ 8: तितली और कली",
+                        "पाठ 9: बुलबुल",
+                        "पाठ 10: मीठी सारंगी",
+                        "पाठ 11: टेसू राजा बीमार",
+                        "पाठ 12: बस के नीचे बाघ"
+                    ]
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Maths Magic"
+                    ],
+                    "topics_en": [
+                        "What is Long, What is Round?",
+                        "Counting in Groups",
+                        "How Much Can You Carry?",
+                        "Counting in Tens",
+                        "Patterns",
+                        "Footprints",
+                        "Jugs and Mugs",
+                        "Tens and Ones",
+                        "My Funday",
+                        "Add Our Points",
+                        "Lines and Lines",
+                        "Give and Take",
+                        "The Longest Step",
+                        "Birds Come, Birds Go",
+                        "How Many Ponytails?"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Environmental Studies (EVS)",
+                    "topics_en": [
+                        "Myself",
+                        "My Family",
+                        "Our Food",
+                        "Our Body Parts",
+                        "Good Habits",
+                        "Festivals",
+                        "Places Around Us",
+                        "Water",
+                        "Plants and Animals"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "పరిచయం (Introduction)",
+                        "కథ – ఆవిడ… బావా సంభాషణ (Story - She... Brother-in-law conversation)",
+                        "పదబంధాలు (Phrases)",
+                        "బొమ్మలు (Toys/Images)",
+                        "సరళ కథలు (Simple Stories)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ನಮ್ಮ ಶಾಲೆ (Our School)",
+                        "ಸ್ನೇಹಿತನು (Friend)",
+                        "ಚಿರತೆ ಹಾಗೂ ಗುಹೆ (Leopard and Cave)",
+                        "ನೀರಿನ ಮಹತ್ವ (Importance of Water)",
+                        "ಹಕ್ಕಿಯ ಹಾಡு (Bird's Song)",
+                        "ಬಯಲು ಮತ್ತು ಗುಡ್ಡ (Field and Hill)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "பசுமை (Greenery)",
+                        "நண்பர்கள் (Friends)",
+                        "விளையாட்டு (Games)",
+                        "சிறுமி கதைகள் (Little Girl Stories)",
+                        "இயற்கை (Nature)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 3",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Marigold",
+                        "Raindrops"
+                    ],
+                    "topics_en": [
+                        "Good Morning",
+                        "The Magic Garden",
+                        "Bird Talk",
+                        "Nina and the Baby Sparrows",
+                        "Little by Little",
+                        "The Enormous Turnip",
+                        "Sea Song",
+                        "A Little Fish Story",
+                        "The Balloon Man",
+                        "The Yellow Butterfly",
+                        "Trains",
+                        "The Story of the Road",
+                        "Puppy and I",
+                        "Little Tiger, Big Tiger",
+                        "What's in the Mailbox?",
+                        "My Silly Sister",
+                        "Don't Tell",
+                        "He is My Brother",
+                        "How Creatures Move",
+                        "The Ship of the Desert"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Rimjhim"
+                    ],
+                    "topics_hi": [
+                        "पाठ 1: कपड़े की दूकान",
+                        "पाठ 2: ऐसी-ऐसी",
+                        "पाठ 3: चाँद",
+                        "पाठ 4: मन करता है",
+                        "पाठ 5: बहादुर बित्तो",
+                        "पाठ 6: हमसे सब कहते",
+                        "पाठ 7: टिप-टिपवा",
+                        "पाठ 8: बंदर बाँट",
+                        "पाठ 9: अक्ल बड़ी या भैंस",
+                        "पाठ 10: क्योंजीमल और कैसे—कैसलिया",
+                        "पाठ 11: मीरा बहन और बाघ",
+                        "पाठ 12: अच्छा",
+                        "पाठ 13: गेंद",
+                        "पाठ 14: बंदर गया खेत में भाग",
+                        "पाठ 15: जब मुझे सांप ने काटा"
+                    ],
+                    "topics_en": []
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Maths Magic"
+                    ],
+                    "topics_en": [
+                        "Where to Look From",
+                        "Fun with Numbers",
+                        "Give and Take",
+                        "Long and Short",
+                        "Shapes and Designs",
+                        "Fun with Give and Take",
+                        "Time Goes On.......",
+                        "Who is Heavier?",
+                        "How Many Times?",
+                        "Play with Patterns",
+                        "Jugs and Mugs",
+                        "Can We Share?",
+                        "Smart Charts!",
+                        "Rupees and Paise"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Environmental Studies (EVS)",
+                    "books": [
+                        "Looking Around"
+                    ],
+                    "topics_en": [
+                        "Poonam’s Day out",
+                        "The Plant Fairy",
+                        "Water O’ Water!",
+                        "Our First School",
+                        "Chhotu’s House",
+                        "Foods We Eat",
+                        "Saying without Speaking",
+                        "Flying High",
+                        "It’s Raining",
+                        "What is Cooking",
+                        "From Here to There",
+                        "Work We Do",
+                        "Sharing Our Feelings",
+                        "The Story of Food"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "ముద్దు మామిడి (Sweet Mango)",
+                        "సరదా పుట (Fun Page)",
+                        "మన చుట్టూ (Around Us)",
+                        "స్నేహితులు (Friends)",
+                        "పిల్లలు చెబుతారు (Children Speak)",
+                        "మంచి మాటలు (Good Sayings)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ಮಾವಿನ ಮರ (Mango Tree)",
+                        "ಹಳ್ಳಿ ಜೀವನ (Village Life)",
+                        "ಪೌರಾಣಿಕ ಕಥೆಗಳು (Mythological Stories)",
+                        "ಪ್ರಪಂಚದ ವಸ್ತುಗಳು (World Objects)",
+                        "ಮಿತ್ರತ್ವ (Friendship)",
+                        "ನಮ್ಮ ಪಾಲು (Our Share)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "ஒற்றுமை (Unity)",
+                        "மரங்கள் (Trees)",
+                        "என் ஊர் (My Village/Town)",
+                        "பாடல் மற்றும் கவிதை (Songs and Poems)",
+                        "நல்ல பழக்கம் (Good Habits)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 4",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Marigold",
+                        "Raindrops"
+                    ],
+                    "topics_en": [
+                        "Wake Up!",
+                        "Neha's Alarm Clock",
+                        "Noses",
+                        "The Little Fir Tree",
+                        "Run!",
+                        "Nasruddin's Aim",
+                        "Why?",
+                        "Alice in Wonderland",
+                        "Don't be Afraid of the Dark",
+                        "Helen Keller",
+                        "The Donkey",
+                        "I Had a Little Pony",
+                        "The Milkman's Cow",
+                        "Hiawatha",
+                        "The Scholar's Mother Tongue",
+                        "A Watering Rhyme",
+                        "The Giving Tree",
+                        "Books",
+                        "Going to Buy a Book",
+                        "The Naughty Boy",
+                        "Pinocchio"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Rimjhim"
+                    ],
+                    "topics_hi": [
+                        "पाठ 1: मन के भोले-भोले बादल",
+                        "पाठ 2: जैसा सवाल वैसा जवाब",
+                        "पाठ 3: किरमिच की गेंद",
+                        "पाठ 4: पापा जब बच्चे थे",
+                        "पाठ 5: मित्रता",
+                        "पाठ 6: सबसे अच्छा पेड़",
+                        "पाठ 7: दोस्त की पोशाक",
+                        "पाठ 8: कौन?",
+                        "पाठ 9: स्वतंत्रता की ओर",
+                        "पाठ 10: थप्प रोटी थप्प दाल",
+                        "पाठ 11: पढ़क्कू की सूझ",
+                        "पाठ 12: सुनो कहानी",
+                        "पाठ 13: नौकर",
+                        "पाठ 14: कितना धन्य है पेड़",
+                        "पाठ 15: पानी की कहानी"
+                    ],
+                    "topics_en": []
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Maths Magic"
+                    ],
+                    "topics_en": [
+                        "Building with Bricks",
+                        "Long and Short",
+                        "A Trip to Bhopal",
+                        "Tick-Tick-Tick",
+                        "The Way The World Looks",
+                        "The Junk Seller",
+                        "Jugs and Mugs",
+                        "Carts and Wheels",
+                        "Halves and Quarters",
+                        "Play with Patterns",
+                        "Tables and Shares",
+                        "How Heavy? How Light?",
+                        "Fields and Fences",
+                        "Smart Charts"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Environmental Studies (EVS)",
+                    "books": [
+                        "Looking Around"
+                    ],
+                    "topics_en": [
+                        "Going to School",
+                        "Ear to Ear",
+                        "A Day with Nandu",
+                        "The Story of Amrita",
+                        "Anita and the Honeybees",
+                        "Omana’s Journey",
+                        "From the Window",
+                        "Reaching Grandmother’s House",
+                        "Changing Families",
+                        "Hu Tu Tu, Hu Tu Tu",
+                        "The Valley of Flowers",
+                        "Changing Times",
+                        "A River's Tale",
+                        "Basva’s Farm",
+                        "From Market to Home",
+                        "A Busy Month",
+                        "Nandita in Mumbai",
+                        "Too Much Water, Too Little Water",
+                        "Abdul in the Garden",
+                        "Eating Together",
+                        "Food and Fun",
+                        "The World in my Home",
+                        "Pochampalli",
+                        "Home and Abroad",
+                        "Spicy Riddles",
+                        "Defence Officer: Wahida",
+                        "Chuskit Goes to School"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "మేల్కొంది (Awaken)",
+                        "వీధి నీది (Is the Street Yours?)",
+                        "అన్నం (Rice)",
+                        "మనపల్లె (Our Village)",
+                        "మధురమైన మైనడు (Sweet Lord)",
+                        "మన తెలుగు రైలు (Our Telugu Train)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ಕುಟುಂಬ ಮತ್ತು ಬಂಢಗಳು (Family and Relations)",
+                        "ನಮ್ಮ ಊರಿನ ಹಬ್ಬಗಳು (Festivals of our Village)",
+                        "ಸೇವೆಯ ಕಥೆಗಳು (Stories of Service)",
+                        "ದೇಶಭಕ್ತಿ (Patriotism)",
+                        "ಪ್ರಕೃತಿ ಪ್ರೀತಿ (Love for Nature)",
+                        "ಬಾಳ lessons (Life Lessons)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "உறவு (Relations)",
+                        "விழா (Festivals)",
+                        "கதைகள் (Stories)",
+                        "தொன்மம் (Ancient/Tradition)",
+                        "சிறந்த நண்பர்கள் (Best Friends)",
+                        "இயற்கைச் சூழல் (Natural Environment)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 5",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Marigold",
+                        "Raindrops"
+                    ],
+                    "topics_en": [
+                        "Ice-cream Man",
+                        "Wonderful Waste!",
+                        "Teamwork",
+                        "Flying Together",
+                        "My Shadow",
+                        "Robinson Crusoe Discovers a Footprint",
+                        "Crying",
+                        "My Elder Brother",
+                        "The Lazy Frog",
+                        "Rip Van Winkle",
+                        "Class Discussion",
+                        "The Talkative Barber",
+                        "Topsy-turvy Land",
+                        "Gulliver's Travels",
+                        "Nobody's Friend",
+                        "The Little Bully",
+                        "Sing a Song of People",
+                        "Malu Bhalu",
+                        "Who Will be Ningthou?"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Rimjhim"
+                    ],
+                    "topics_hi": [
+                        "पाठ 1: राख की रस्सी",
+                        "पाठ 2: फसलों के त्योहार",
+                        "पाठ 3: खिलौनेवाला",
+                        "पाठ 4: नन्हा फनकार",
+                        "पाठ 5: जहाँ चाह वहाँ राह",
+                        "पाठ 6: चिट्ठियों की अनूठी दुनिया",
+                        "पाठ 7: डाकिए की कहानी",
+                        "पाठ 8: वे दिन भी क्या दिन थे",
+                        "पाठ 9: एक माँ की बेबसी",
+                        "पाठ 10: एक दिन की बादशाहता",
+                        "पाठ 11: वही दिन होंगे",
+                        "पाठ 12: पानी रे पानी",
+                        "पाठ 13: शहीद झलकारी बाई",
+                        "पाठ 14: बाघ आया",
+                        "पाठ 15: स्वामी के साथ मैं भी"
+                    ],
+                    "topics_en": []
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Maths Magic"
+                    ],
+                    "topics_en": [
+                        "The Fish Tale",
+                        "Shapes And Angles",
+                        "How Many Squares?",
+                        "Parts And Wholes",
+                        "Does it Look The Same?",
+                        "Be My Multiple, I'll Be Your Factor",
+                        "Can You See The Pattern?",
+                        "Mapping Your Way",
+                        "Boxes And Sketches",
+                        "Tenths And Hundredths",
+                        "Area and Its Boundary",
+                        "Smart Charts",
+                        "Ways To Multiply And Divide",
+                        "How Big? How Heavy?"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Environmental Studies (EVS)",
+                    "books": [
+                        "Looking Around"
+                    ],
+                    "topics_en": [
+                        "Super Senses",
+                        "A Snake Charmer’s Story",
+                        "From Tasting to Digesting",
+                        "Mangoes Round the Year",
+                        "Seeds and Seedlings",
+                        "Every Drop Counts",
+                        "Experiments with Water",
+                        "A Treat for Mosquitoes",
+                        "Up You Go!",
+                        "Walls Tell Stories",
+                        "Sunita in Space",
+                        "What if it Finishes…?",
+                        "A Shelter so High!",
+                        "When the Earth Shook!",
+                        "Blow Hot, Blow Cold",
+                        "Who will do this Work?",
+                        "Across the Wall",
+                        "No Place for Us?",
+                        "A Seed tells a Farmer’s Story",
+                        "Whose Forests?",
+                        "Like Father, Like Daughter",
+                        "On the Move Again"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "బడి పల్లకి (Palakki to School)",
+                        "మల్లెపూల వాసన (Smell of Jasmine)",
+                        "స్నేహం (Friendship)",
+                        "ఓ చిన్న చెట్టు గొప్ప కథ (Great Story of a Small Tree)",
+                        "మన జాతి పురాణం (Our History)",
+                        "మంచి మాటలు (Good Sayings)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ಪ್ರಾಮಾಣಿಕತೆ (Honesty)",
+                        "ಮಹಾನವರು (Great People)",
+                        "ಪ್ರಕೃತಿ ಮತ್ತು ಪರಿಸರ (Nature and Environment)",
+                        "ವಿದ್ಯೆ ಮತ್ತು ಶ್ರದ್ಧೆ (Education and Dedication)",
+                        "ಪ್ರತಿದಿನದ ಆಚರಣೆ (Daily Practice)",
+                        "ಜಾನಪದ ಕಥೆಗಳು (Folk Stories)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "அறம் (Virtue/Ethics)",
+                        "குடும்பம் (Family)",
+                        "நண்பர்கள் (Friends)",
+                        "பசுமை (Greenery)",
+                        "கல்வி (Education)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 6",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Honeysuckle",
+                        "A Pact with the Sun (Supplementary)"
+                    ],
+                    "topics_en": {
+                        "Prose": [
+                            "Who Did Patrick’s Homework?",
+                            "How the Dog Found Himself a New Master!",
+                            "Taro’s Reward",
+                            "An Indian–American Woman in Space: Kalpana Chawla",
+                            "A Different Kind of School",
+                            "Who I Am",
+                            "Fair Play",
+                            "A Game of Chance",
+                            "Desert Animals",
+                            "The Banyan Tree"
+                        ],
+                        "Poems": [
+                            "A House, A Home",
+                            "The Kite",
+                            "The Quarrel",
+                            "Beauty",
+                            "Where Do All the Teachers Go?",
+                            "The Wonderful Words",
+                            "Vocation",
+                            "What if"
+                        ],
+                        "Supplementary": [
+                            "A Tale of Two Birds",
+                            "The Friendly Mongoose",
+                            "The Shepherd’s Treasure",
+                            "The Old-Clock Shop",
+                            "Tansen",
+                            "The Monkey and the Crocodile",
+                            "The Wonder Called Sleep",
+                            "A Pact with the Sun",
+                            "What Happened to the Reptiles",
+                            "A Strange Wrestling Match"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Vasant (Bhag 1)",
+                        "Bal Ramkatha"
+                    ],
+                    "topics_hi": [
+                        "वह चिड़िया",
+                        "बचपन",
+                        "Bal Ramkatha (Ramayana based chapters)"
+                    ],
+                    "topics_en": []
+                },
+                {
+                    "subject": "Mathematics",
+                    "topics_en": [
+                        "Knowing Our Numbers",
+                        "Whole Numbers",
+                        "Playing with Numbers",
+                        "Basic Geometrical Ideas",
+                        "Understanding Elementary Shapes",
+                        "Integers",
+                        "Fractions",
+                        "Decimals",
+                        "Data Handling",
+                        "Mensuration",
+                        "Algebra",
+                        "Ratio and Proportion",
+                        "Symmetry",
+                        "Practical Geometry"
+                    ]
+                },
+                {
+                    "subject": "Science",
+                    "topics_en": [
+                        "Food: Where Does It Come From?",
+                        "Components of Food",
+                        "Fibre to Fabric",
+                        "Sorting Materials into Groups",
+                        "Separation of Substances",
+                        "Changes Around Us",
+                        "Getting to Know Plants",
+                        "Body Movements",
+                        "The Living Organisms and Their Surroundings",
+                        "Motion and Measurement of Distances",
+                        "Light, Shadows, and Reflections",
+                        "Electricity and Circuits",
+                        "Fun with Magnets",
+                        "Water",
+                        "Air Around Us",
+                        "Garbage In, Garbage Out"
+                    ]
+                },
+                {
+                    "subject": "Social Science",
+                    "sections": {
+                        "History": [
+                            "What, Where, How and When?",
+                            "On the Trail of the Earliest People",
+                            "From Gathering to Growing Food",
+                            "In the Earliest Cities",
+                            "What Books and Burials Tell Us",
+                            "Kingdoms, Kings and an Early Republic",
+                            "New Questions and Ideas",
+                            "Ashoka, The Emperor Who Gave Up War",
+                            "Vital Villages, Thriving Towns",
+                            "Traders, Kings and Pilgrims",
+                            "New Empires and Kingdoms",
+                            "Buildings, Paintings and Books"
+                        ],
+                        "Civics": [
+                            "Understanding Diversity",
+                            "Diversity and Discrimination",
+                            "What is Government?",
+                            "Key Elements of a Democratic Government",
+                            "Panchayati Raj",
+                            "Rural Administration",
+                            "Urban Administration",
+                            "Rural Livelihoods",
+                            "Urban Livelihoods"
+                        ],
+                        "Geography": [
+                            "The Earth in the Solar System",
+                            "Globe: Latitudes and Longitudes",
+                            "Motions of the Earth",
+                            "Maps",
+                            "Major Domains of the Earth",
+                            "Major Landforms of the Earth",
+                            "Our Country – India",
+                            "India: Climate, Vegetation and Wildlife"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "హరివిల్లు (Rainbow)",
+                        "స్వచ్ఛత – సంపద (Cleanliness is Wealth)",
+                        "ఆనందం – ఆరోగ్యం (Happiness – Health)",
+                        "పిల్లల స్వప్నం (Children's Dream)",
+                        "ప్రవర్తన (Behavior)",
+                        "శుభాషయం (Congratulations)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ಏರುವ ಗಿರಿ (Climbing Hill)",
+                        "ಬಾಂಧವ್ಯ (Relationship)",
+                        "ಗೋಳಿ ಕಥೆ (Marble Story)",
+                        "ನಮ್ಮ ಊರು (Our Village)",
+                        "ಸಹೋದರ್ಯ (Brotherhood)",
+                        "ಹಕ್ಕಿ ಹಾರುವುದು (Bird Flying)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "விழிப்புணர்வு (Awareness)",
+                        "ஊர் வாழ்வு (Village Life)",
+                        "புதுசு (Newness)",
+                        "வாழ்கை (Life)",
+                        "பசுமை (Greenery)",
+                        "தமிழ்ப் பாஷை (Tamil Language)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 7",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Honeycomb",
+                        "An Alien Hand"
+                    ],
+                    "topics_note": "Format similar to Class 6 (Prose/Poems/Supplementary)"
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Vasant",
+                        "Durva",
+                        "Bal Mahabharat Katha"
+                    ],
+                    "topics_note": "Format similar to Class 6"
+                },
+                {
+                    "subject": "Mathematics",
+                    "topics_note": "Full list similar to Class 6 structure"
+                },
+                {
+                    "subject": "Science",
+                    "topics_note": "Full list similar to Class 6 structure"
+                },
+                {
+                    "subject": "Social Science",
+                    "books": [
+                        "History (Our Pasts – II)",
+                        "Civics (Social and Political Life – II)",
+                        "Geography (Our Environment)"
+                    ],
+                    "topics_note": "Format similar to Class 6"
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "సామూద్రికుడు (The Oceanographer)",
+                        "పరమహంసన సరస్వతి (Saraswati)",
+                        "జీవశాస్త్రజ్ఞుడు (Biologist)",
+                        "పదబంధాలు (Phrases)",
+                        "సామెట్లు (Proverbs)",
+                        "కథలు (Stories)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ನಾಯಿ ಮತ್ತು ಹಕ್ಕಿ (Dog and Bird)",
+                        "ಭಾರತ ಗುಂಪು (Indian Group)",
+                        "ಹೈಸ್ಕೂಲ್ (High School)",
+                        "ಮಾತು ಹೇಳಿ (Speak Up)",
+                        "ಬೆಲ್ಲ ವಾಸನೆ (Smell of Jaggery)",
+                        "ಸಂವಾದ (Dialogue)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "அறிவு (Knowledge)",
+                        "படைப்பாளர் (Creator)",
+                        "பாரம்பரிய மரபுகள் (Traditional Customs)",
+                        "மகிழ்ச்சி (Happiness)",
+                        "நல்லெழுத்து (Good Writing/Calligraphy)",
+                        "கவிதை (Poetry)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 8",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Honeydew",
+                        "It So Happened"
+                    ],
+                    "sections": {
+                        "Honeydew": [
+                            "The Best Christmas Present in the World",
+                            "The Tsunami",
+                            "Glimpses of the Past",
+                            "Bepin Choudhury’s Lapse of Memory",
+                            "The Summit Within",
+                            "This is Jody’s Fawn",
+                            "A Visit to Cambridge",
+                            "A Short Monsoon Diary",
+                            "The Great Stone Face–I",
+                            "The Great Stone Face–II"
+                        ],
+                        "It So Happened": [
+                            "How the Camel got his hump",
+                            "Children at work",
+                            "The Selfish Giant",
+                            "The Treasure within",
+                            "Princess September",
+                            "The Fight",
+                            "The Open Window",
+                            "Jalebis",
+                            "The Comet — I",
+                            "The Comet — II"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Vasant"
+                    ],
+                    "topics_hi": [
+                        "ध्वनि",
+                        "लाख की चूड़ियाँ",
+                        "बस की यात्रा",
+                        "दीवानों की हस्ती",
+                        "चिट्ठियों की अनूठी दुनिया",
+                        "भगवान के डाकिए",
+                        "क्या निराश हुआ जाए",
+                        "यह सबसे कठिन समय नहीं",
+                        "कबीर की साखियाँ",
+                        "कामचोर",
+                        "जब सिनेमा ने बोलना सीखा",
+                        "सुदामा चरित",
+                        "जहाँ पहिया है",
+                        "अकबरी लोटा",
+                        "सूरदास के पद",
+                        "पानी की कहानी",
+                        "बाज और साँप",
+                        "टोपी"
+                    ]
+                },
+                {
+                    "subject": "Mathematics",
+                    "books": [
+                        "Mathematics"
+                    ],
+                    "topics_en": [
+                        "Rational Numbers",
+                        "Linear Equations in One Variable",
+                        "Understanding Quadrilaterals",
+                        "Practical Geometry",
+                        "Data Handling",
+                        "Squares and Square Roots",
+                        "Cubes and Cube Roots",
+                        "Comparing Quantities",
+                        "Algebraic Expressions and Identities",
+                        "Visualising Solid Shapes",
+                        "Mensuration",
+                        "Exponents and Powers",
+                        "Direct and Inverse Proportions",
+                        "Factorisation",
+                        "Introduction to Graphs",
+                        "Playing with Numbers"
+                    ]
+                },
+                {
+                    "subject": "Science",
+                    "books": [
+                        "Science"
+                    ],
+                    "topics_en": [
+                        "Crop Production and Management",
+                        "Microorganisms: Friend and Foe",
+                        "Synthetic Fibres and Plastics",
+                        "Materials: Metals and Non-Metals",
+                        "Coal and Petroleum",
+                        "Combustion and Flame",
+                        "Conservation of Plants and Animals",
+                        "Cell - Structure and Functions",
+                        "Reproduction in Animals",
+                        "Reaching the Age of Adolescence",
+                        "Force and Pressure",
+                        "Friction",
+                        "Sound",
+                        "Chemical Effects of Electric Current",
+                        "Some Natural Phenomena",
+                        "Light",
+                        "Stars and The Solar System",
+                        "Pollution of Air and Water"
+                    ]
+                },
+                {
+                    "subject": "Social Science",
+                    "books": [
+                        "Our Pasts III",
+                        "Resources and Development",
+                        "Social and Political Life III"
+                    ],
+                    "sections": {
+                        "History": [
+                            "How, When and Where",
+                            "From Trade to Territory",
+                            "Ruling the Countryside",
+                            "Tribals, Dikus and the Vision of a Golden Age",
+                            "When People Rebel",
+                            "Weavers, Iron Smelters and Factory Owners",
+                            "Civilising the “Native”, Educating the Nation",
+                            "Women, Caste and Reform",
+                            "The Making of the National Movement",
+                            "India After Independence"
+                        ],
+                        "Geography": [
+                            "Resources",
+                            "Land, Soil, Water, Natural Vegetation and Wildlife Resources",
+                            "Mineral and Power Resources",
+                            "Agriculture",
+                            "Industries",
+                            "Human Resources"
+                        ],
+                        "Civics": [
+                            "The Indian Constitution",
+                            "Understanding Secularism",
+                            "Why do we need a Parliament?",
+                            "Understanding Laws",
+                            "Judiciary",
+                            "Understanding Our Criminal Justice System",
+                            "Understanding Marginalisation",
+                            "Confronting Marginalisation",
+                            "Public Facilities",
+                            "Law and Social Justice"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "విజయ పథంలో (On the Road to Success)",
+                        "ప్రవేశ ద్వారం (Gateway)",
+                        "నాగరికత (Civilization)",
+                        "జీవితం – జ్ఞానం (Life – Knowledge)",
+                        "పల్లె జీవితం (Village Life)",
+                        "మంచి మాటలు (Good Sayings)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "topics_local": [
+                        "ಉತ್ಸಾಹ (Enthusiasm)",
+                        "ಘಮ (Fragrance)",
+                        "ಸ್ನೇಹ (Friendship)",
+                        "ಹಕ್ಕಿಯ ಹಾಡು (Bird's Song)",
+                        "ಮಾನವೀಯತೆ (Humanity)",
+                        "ಪದ್ಯಗಳು (Poems)"
+                    ]
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "topics_local": [
+                        "சாதனை (Achievement)",
+                        "ஊர் வாழ்வு (Village Life)",
+                        "வாழ்க்கையின் பாடம் (Lessons of Life)",
+                        "தண்ணீர் (Water)",
+                        "தமிழர் பெருமை (Pride of Tamils)"
+                    ]
+                }
+            ]
+        },
+        {
+            "class_level": "Class 9",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "Beehive",
+                        "Moments"
+                    ],
+                    "topics_en": [],
+                    "sections": {
+                        "Beehive": [
+                            "The Fun They Had",
+                            "The Sound of Music",
+                            "The Little Girl",
+                            "A Truly Beautiful Mind",
+                            "The Snake and the Mirror",
+                            "My Childhood",
+                            "Packing",
+                            "Reach for the Top",
+                            "The Bond of Love",
+                            "Kathmandu",
+                            "If I Were You"
+                        ],
+                        "Moments": [
+                            "The Lost Child",
+                            "The Adventures of Toto",
+                            "Iswaran the Storyteller",
+                            "In the Kingdom of Fools",
+                            "The Happy Prince",
+                            "Weathering the Storm in Ersama",
+                            "The Last Leaf",
+                            "A House Is Not a Home",
+                            "The Accidental Tourist",
+                            "The Beggar"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Kshitij",
+                        "Sparsh",
+                        "Kritika",
+                        "Sanchayan"
+                    ],
+                    "topics_hi": [],
+                    "sections": {
+                        "Kshitij": [
+                            "दो बैलों की कथा",
+                            "ल्हासा की ओर",
+                            "उपभोक्तावाद की संस्कृति",
+                            "साँवले सपनों की याद",
+                            "नाना साहब की पुत्री देवी मैना को भस्म कर दिया गया",
+                            "प्रेमचंद के फटे जूते",
+                            "मेरे बचपन के दिन",
+                            "एक कुत्ता और एक मैना"
+                        ],
+                        "Sparsh": [
+                            "धूल",
+                            "दुख का अधिकार",
+                            "एवरेस्ट: मेरी शिखर यात्रा",
+                            "तुम कब जाओगे, अतिथि",
+                            "वैज्ञानिक चेतना के वाहक चंद्रशेखर वेंकट रामन",
+                            "कीचड़ का काव्य",
+                            "धर्म की आड़",
+                            "शुक्र तारे के समान"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Mathematics",
+                    "topics_en": [
+                        "Number Systems",
+                        "Polynomials",
+                        "Coordinate Geometry",
+                        "Linear Equations in Two Variables",
+                        "Introduction to Euclid’s Geometry",
+                        "Lines and Angles",
+                        "Triangles",
+                        "Quadrilaterals",
+                        "Areas of Parallelograms and Triangles",
+                        "Circles",
+                        "Constructions",
+                        "Heron’s Formula",
+                        "Surface Areas and Volumes",
+                        "Statistics",
+                        "Probability"
+                    ],
+                    "books": [
+                        "Mathematics"
+                    ]
+                },
+                {
+                    "subject": "Science",
+                    "topics_en": [
+                        "Matter in Our Surroundings",
+                        "Is Matter Around Us Pure",
+                        "Atoms and Molecules",
+                        "Structure of the Atom",
+                        "The Fundamental Unit of Life",
+                        "Tissues",
+                        "Diversity in Living Organisms",
+                        "Motion",
+                        "Force and Laws of Motion",
+                        "Gravitation",
+                        "Work and Energy",
+                        "Sound",
+                        "Why Do We Fall Ill",
+                        "Natural Resources",
+                        "Improvement in Food Resources"
+                    ],
+                    "books": [
+                        "Science"
+                    ]
+                },
+                {
+                    "subject": "Social Science",
+                    "sections": {
+                        "History": [
+                            "The French Revolution",
+                            "Socialism in Europe and the Russian Revolution",
+                            "Nazism and the Rise of Hitler",
+                            "Forest Society and Colonialism",
+                            "Pastoralists in the Modern World"
+                        ],
+                        "Geography": [
+                            "India – Size and Location",
+                            "Physical Features of India",
+                            "Drainage",
+                            "Climate",
+                            "Natural Vegetation and Wildlife",
+                            "Population"
+                        ],
+                        "Civics": [
+                            "What is Democracy? Why Democracy?",
+                            "Constitutional Design",
+                            "Electoral Politics",
+                            "Working of Institutions",
+                            "Democratic Rights"
+                        ],
+                        "Economics": [
+                            "The Story of Village Palampur",
+                            "People as Resource",
+                            "Poverty as a Challenge",
+                            "Food Security in India"
+                        ]
+                    },
+                    "books": [
+                        "India and the Contemporary World I",
+                        "Contemporary India I",
+                        "Democratic Politics I",
+                        "Economics"
+                    ]
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "ఆత్మీయత (Affection)",
+                        "విజయులు (Victors)",
+                        "జల కళ (Art of Water)",
+                        "మన జీవితం (Our Life)",
+                        "ధైర్యవంతుడు (The Courageous)",
+                        "తెలుగు సాహిత్యం పరిచయం (Intro to Telugu Literature)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "sections": {
+                        "Prose": [
+                            "ಕನ್ನಡ್ ಮೌಲ್ವಿ (Kannada Moulvi)",
+                            "ಸಾವಿರ ದೀಪಗಳ ನಗರ (City of a Thousand Lights)",
+                            "ಆದर्श ಶಿಕ್ಷಕ (Ideal Teacher)",
+                            "ಆನೆ ಬಾಯಿ ಕೊಳ (Elephant Mouth Pond)",
+                            "ಸಮಾಜಸೇವೆ (Social Service)",
+                            "ಮುಕ್ತ ಮನಸು (Open Mind)"
+                        ],
+                        "Poetry": [
+                            "ಹೊಸ ಹಾಡು (New Song)",
+                            "ಸಿರಿಯ ನಿನ್ನೇನೆ ಬಣ್ಣಿಪೆನು (I praise your richness)",
+                            "ಮಾವಯ್ಯನ ಹಗ್ಗ (Uncle's Rope)"
+                        ],
+                        "Supplementary": [
+                            "ಗುಣಸಾಗರಿ ಪಂಡರಿ ಬಾಯಿ",
+                            "ಪುಟ್ಟ ಹಕ್ಕಿ (Little Bird)"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "sections": {
+                        "Themes": [
+                            "கல்வி (Education)",
+                            "சாதனை (Achievement)",
+                            "விசாரணை (Inquiry)",
+                            "சமூகஒற்றுமை (Social Unity)"
+                        ],
+                        "Poems": [
+                            "தமிழின் பெருமை (Pride of Tamil)",
+                            "உலகம் (World)",
+                            "இயற்கை (Nature)"
+                        ],
+                        "Supplementary": [
+                            "குறள் தொகுப்பு (Kural Collection)",
+                            "சிறப்புக் கதைகள் (Special Stories)"
+                        ]
+                    }
+                }
+            ]
+        },
+        {
+            "class_level": "Class 10",
+            "subjects": [
+                {
+                    "subject": "English",
+                    "books": [
+                        "First Flight",
+                        "Footprints Without Feet"
+                    ],
+                    "topics_en": [
+                        "Reading",
+                        "Writing",
+                        "Grammar",
+                        "Literature (prose, poetry)"
+                    ],
+                    "topics_hi": [],
+                    "sections": {
+                        "First Flight": [
+                            "A Letter to God",
+                            "Nelson Mandela: Long Walk to Freedom",
+                            "Two Stories about Flying",
+                            "From the Diary of Anne Frank",
+                            "The Hundred Dresses–I",
+                            "The Hundred Dresses–II",
+                            "Glimpses of India",
+                            "Mijbil the Otter",
+                            "Madam Rides the Bus",
+                            "The Sermon at Benares",
+                            "The Proposal"
+                        ],
+                        "Footprints Without Feet": [
+                            "A Triumph of Surgery",
+                            "The Thief’s Story",
+                            "The Midnight Visitor",
+                            "A Question of Trust",
+                            "Footprints without Feet",
+                            "The Making of a Scientist",
+                            "The Necklace",
+                            "The Hack Driver",
+                            "Bholi",
+                            "The Book That Saved the Earth"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Hindi",
+                    "books": [
+                        "Kshitij",
+                        "Sparsh"
+                    ],
+                    "topics_hi": [],
+                    "sections": {
+                        "Kshitij": [
+                            "पद (सूरदास)",
+                            "राम-लक्ष्मण-परशुराम संवाद",
+                            "सवैया और कवित्त (देव)",
+                            "आत्मकथ्य (जयशंकर प्रसाद)",
+                            "उत्साह और अट नहीं रही है (सूर्यकांत त्रिपाठी 'निराला')",
+                            "यह दंतुरित मुसकान और फसल (नागार्जुन)",
+                            "छाया मत छूना (गिरिजाकुमार माथुर)",
+                            "कन्यादान (ऋतुराज)",
+                            "संगतकार (मंगलेश डबराल)"
+                        ],
+                        "Sparsh": [
+                            "साखी (कबीर)",
+                            "पद (मीरा)",
+                            "दोहे (बिहारी)",
+                            "मनुष्यता (मैथिलीशरण गुप्त)",
+                            "पर्वत प्रदेश में पावस (सुमित्रानंदन पंत)",
+                            "तोप (वीरेन डंगवाल)",
+                            "आत्मत्राण (रवींद्रनाथ ठाकुर)"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Mathematics",
+                    "topics_en": [
+                        "Real Numbers",
+                        "Polynomials",
+                        "Pair of Linear Equations in Two Variables",
+                        "Quadratic Equations",
+                        "Arithmetic Progressions",
+                        "Triangles",
+                        "Coordinate Geometry",
+                        "Introduction to Trigonometry",
+                        "Applications of Trigonometry",
+                        "Circles",
+                        "Constructions",
+                        "Areas Related to Circles",
+                        "Surface Areas and Volumes",
+                        "Statistics",
+                        "Probability"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Science",
+                    "topics_en": [
+                        "Chemical Reactions and Equations",
+                        "Acids, Bases and Salts",
+                        "Metals and Non-metals",
+                        "Carbon and its Compounds",
+                        "Periodic Classification of Elements",
+                        "Life Processes",
+                        "Control and Coordination",
+                        "How do Organisms Reproduce?",
+                        "Heredity and Evolution",
+                        "Light: Reflection and Refraction",
+                        "The Human Eye and the Colourful World",
+                        "Electricity",
+                        "Magnetic Effects of Electric Current",
+                        "Sources of Energy",
+                        "Our Environment",
+                        "Sustainable Management of Natural Resources"
+                    ],
+                    "topics_hi": []
+                },
+                {
+                    "subject": "Social Science",
+                    "sections": {
+                        "History": [
+                            "The Rise of Nationalism in Europe",
+                            "Nationalism in India",
+                            "The Making of a Global World",
+                            "The Age of Industrialisation",
+                            "Print Culture and the Modern World"
+                        ],
+                        "Geography": [
+                            "Resources and Development",
+                            "Forest and Wildlife Resources",
+                            "Water Resources",
+                            "Agriculture",
+                            "Minerals and Energy Resources",
+                            "Manufacturing Industries",
+                            "Lifelines of National Economy"
+                        ],
+                        "Civics": [
+                            "Power Sharing",
+                            "Federalism",
+                            "Democracy and Diversity",
+                            "Gender, Religion, and Caste",
+                            "Popular Struggles and Movements",
+                            "Political Parties",
+                            "Outcomes of Democracy",
+                            "Challenges to Democracy"
+                        ],
+                        "Economics": [
+                            "Development",
+                            "Sectors of the Indian Economy",
+                            "Money and Credit",
+                            "Globalisation and the Indian Economy",
+                            "Consumer Rights"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Telugu (First Language)",
+                    "topics_local": [
+                        "తెగువది తల్లి (Mother of Courage)",
+                        "పునర్జన్మ (Rebirth)",
+                        "అల్పాహారం (Breakfast)",
+                        "మన ఆరు ముగ్గురు (Our Six Youths)",
+                        "కృష్ణదేవరాయలు ఉన్నపుడు (When Krishnadevaraya was Alive)",
+                        "తెలుగుజాతి తల్లి (Mother of Telugu People)",
+                        "ఆది నిర్వాళి (The Original Solution)",
+                        "నవ్య కథలు (Modern Stories)"
+                    ]
+                },
+                {
+                    "subject": "Kannada (First Language)",
+                    "sections": {
+                        "Prose": [
+                            "ಯುದ್ಧ (War)",
+                            "ಶಬರಿ (Shabari)",
+                            "ಲಂಡನ್ ನಗರ (London City)",
+                            "ಭಾಗ್ಯ ಶಿಲ್ಪಿಗಳು (Architects of Destiny)",
+                            "ಎಡೆಗೆ ಬಿದ್ದ ಅಕ್ಷರ (The Fallen Letter)",
+                            "ವ್ಯಾಘ್ರ ಗೀತೆ (Tiger Song)",
+                            "ವೃಕ್ಷ ಸಾಕ್ಷಿ (Tree Witness)",
+                            "ಸುಕುಮಾರ ಸ್ವಾಮಿ ಕಥೆ (Story of Sukumara Swami)"
+                        ],
+                        "Poetry": [
+                            "ಹಕ್ಕಿ ಹಾರುತಿದೆ ನೋಡಿದಿರಾ (Have you seen the bird flying?)",
+                            "ಹಸಿರು (Green)",
+                            "ಸಂಕಲ್ಪ ಗೀತೆ (Song of Resolve)"
+                        ],
+                        "Supplementary": [
+                            "ಸ್ವಾಮಿ ವಿವೇಕಾನಂದರ ಚಿಂತನೆಗಳು (Thoughts of Swami Vivekananda)",
+                            "ಜನಪದ ಓಗಟುಗಳು (Folk Riddles)"
+                        ]
+                    }
+                },
+                {
+                    "subject": "Tamil (First Language)",
+                    "sections": {
+                        "Themes": [
+                            "திருக்குறள் (Thirukkural)",
+                            "சாதனையாளர் (Achiever)",
+                            "கல்வி (Education)",
+                            "சமூக அன்பு (Social Love)",
+                            "தமிழர் பெருமை (Pride of Tamils)"
+                        ],
+                        "Poems": [
+                            "விடிவெள்ளி (Morning Star)",
+                            "புதுமைப் பாடல்கள் (New Songs)"
+                        ],
+                        "Supplementary": [
+                            "அரசியல் (Politics)",
+                            "அறிவியல் கட்டுரை (Science Essay)",
+                            "புராணக் கதைகள் (Mythological Stories)"
+                        ]
+                    }
+                }
+            ]
+        }
+    ]
+}
