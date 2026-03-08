@@ -1,6 +1,6 @@
 # 📚 Village Digital Tutor
 
-Welcome to **Village Digital Tutor**, an offline-friendly, comprehensive e-learning platform designed to bring structured tech-based education to students in rural and underserved areas.
+Welcome to **Village Digital Tutor**, a comprehensive e-learning platform designed to bring structured tech-based education to students in rural and underserved areas.
 
 ## 🚀 Tech Stack
 
